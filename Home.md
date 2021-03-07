@@ -10,3 +10,4 @@ Don't get nervous after you've hit **Install**. Depending on your hardware, it m
 * [How to access the configuration](https://github.com/devRoemer/hassio-homegear-generic/wiki/Access-the-config)
 * [What to do after setup](https://github.com/devRoemer/hassio-homegear-generic/wiki/Post-Setup-instructions)
 * [Using USB/Serial devices of the host](https://github.com/devRoemer/hassio-homegear-generic/wiki/Using-USB-Serial-devices)
+* [How to access the web ui](https://github.com/devRoemer/hassio-homegear-generic/wiki/Post-Setup-instructions)
