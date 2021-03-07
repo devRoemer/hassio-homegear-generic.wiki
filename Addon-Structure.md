@@ -7,7 +7,7 @@ A folder named `homegear/` will be added to the `/config` directory of your Hass
 `/config/homegear` corresponds to `/etc/homegear` in Homegear.
 
 ## The shared data directory
-Homegear usually stores its database and other variable data in this directory.
+Homegear usually stores its database (`/share/homegear/lib/db.sql`) and other variable data in this directory.
 
 **It is advisable to perform backups of this folder!**
 
