@@ -1,5 +1,7 @@
-### Disable RPCSERVER4
+## Disable unused RpcServers
 
-To avoid warnings related to port 2004 disable the rpcserver 4 if you don't need it.
+Open `/config/homegear/rpcservers.conf` and comment out all RPCServers (and the corresponding configuration flags) you don't need/use.
+As an example i am only using the max integration and commented out everything except RPCServer1 that is also used for the web ui.
 
-Therefore just open the config "/config/homegear/rpcservers.conf" and comment everything after "[RPCServer4]" (including it) with a "#" char.
+Even if you need more it is recommended to start with a small setup and configure others if the rest works. Keep an eye on the log files!
+
