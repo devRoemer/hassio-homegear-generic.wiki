@@ -14,3 +14,7 @@ Homegear usually stores its database (`/share/homegear/lib/db.sql`) and other va
 A folder named `homegear/` will be added to the `/share` directory of your Hassio instance.
 
 `/share/homegear/lib` is mapped to `/var/lib/homegear` in the Docker container.
+
+## Accessing the logs
+
+Homegear logs will be in `/share/homegear/log`
