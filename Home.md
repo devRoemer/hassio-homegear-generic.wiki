@@ -1,8 +1,12 @@
 ## How to setup
 
-Add this repo (https://github.com/devRoemer/hassio-homegear-generic) to Hassio as [described here](https://home-assistant.io/hassio/installing_third_party_addons/) and install the **Homegear** add-on.
+This addin can be installed by adding the following repository to Home Assistant:
 
-Don't get nervous after you've hit **Install**. Depending on your hardware, it may take up to half an hour before Homegear is installed. Once it appears in the list of installed add-ons, you'll have to **open** and **start** it.
+`https://github.com/devRoemer/hassio-addon-repository`
+
+Click [here](https://github.com/devRoemer/hassio-addon-repository) for more detailed installation instructions.
+
+Don't get nervous after you've hit **Install**. Depending on your hardware, it may take up to half an hour before Homegear is installed. Once it appears in the list of installed add-ons, you'll have to **open** and **start** it. You might even get an error dialog (some kind of timeout). Look at the supervisor logs. If there is no error there just wait a little bit longer. The Addon should appear later on.
 
 ## What's next
 
