@@ -1,6 +1,6 @@
 The admin ui is available by calling the following url:
 
-http://<HASSIO-IP>:2001/admin/
+http://HASSIO-IP:2001/admin/
 
 ## Ingress support
 
