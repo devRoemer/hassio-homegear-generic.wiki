@@ -30,6 +30,10 @@ By default after a regular homegear installation these are enabled:
 
 It is recommended to disable the ones you don't need. Threfore open the corresponding configuration and have a look at the section `[General]`. Disable the module by setting the flag `moduleEnabled` to `false`
 
+## Disable auto device-permissions
+
+Open `/config/homegear/main.conf` and change the value of `setDevicePermissions` to `false`. The homegear user is added to the group of `/dev/ttyUSB*` or a `/dev/ttyAMA*` devices automatically during startup. Leaving this flag enabled causes a warning in the log files. This is because Home Assistant auto mounts the devices to the docker container with homegear so that they are read only file systems.
+
 ## Configuring your integration
 
 Depending on your integration you have to configure different values. For further instruction have a look at the [Homegear](https://doc.homegear.eu/overview/) documentation.
