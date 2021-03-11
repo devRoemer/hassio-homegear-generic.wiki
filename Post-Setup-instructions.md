@@ -36,7 +36,9 @@ Open `/config/homegear/main.conf` and change the value of `setDevicePermissions`
 
 ## Disable node-blue
 
-Node-Blue is a custom version of node-red that is integrated into homegear. If you want to configure workflows you should use the Home Assistant [Node-Rad addin](https://github.com/hassio-addons/addon-node-red).
+Node-Blue is a custom version of node-red that is integrated into homegear. If you want to configure workflows you should use the Home Assistant [Node-Rad addin](https://github.com/hassio-addons/addon-node-red) that offers better Home Assistant integration.
+
+Open `/config/homegear/main.conf` and change the value of `enableNodeBlue` to `false`.
 
 ## Configuring your integration
 
