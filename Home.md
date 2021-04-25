@@ -12,7 +12,7 @@ Don't get nervous after you've hit **Install**. Depending on your hardware, it m
 
 * [Structure of this addon](https://github.com/devRoemer/hassio-homegear-generic/wiki/Addon-Structure)
 * [How to access the configuration](https://github.com/devRoemer/hassio-homegear-generic/wiki/Access-the-config)
-* [How to access the cli](https://github.com/devRoemer/hassio-homegear-generic/wiki/Accessing-the-homegear-cli)
 * [What to do after setup](https://github.com/devRoemer/hassio-homegear-generic/wiki/Post-Setup-instructions)
+* [How to access the cli](https://github.com/devRoemer/hassio-homegear-generic/wiki/Accessing-the-homegear-cli)
 * [Using USB/Serial devices of the host](https://github.com/devRoemer/hassio-homegear-generic/wiki/Using-USB-Serial-devices)
 * [How to access the web ui](https://github.com/devRoemer/hassio-homegear-generic/wiki/Accessing-the-admin-ui)
