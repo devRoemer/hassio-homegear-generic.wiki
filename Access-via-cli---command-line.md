@@ -1,7 +1,7 @@
 You might wish to configure your integration by using shell commands. Below there is one of the (easier) ways to access the cli of your homegear instance.
 
 ## Preconditions
-* On hassio you can install a addon to have ssh access over a web terminal: https://github.com/hassio-addons/addon-ssh
+* On hassio install the addon to have ssh access over a web terminal: https://github.com/hassio-addons/addon-ssh
 * Protected mode is (temporary) disabled in the addon
 * For security reasons you can manually start the addon if you need access and leave it stopped otherwise
 
