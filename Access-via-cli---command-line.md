@@ -1,4 +1,4 @@
-You might wish to configure your integration by using shell commands. Below there is one of the (easier) ways to access the cli of your homegear instance.
+You might wish to configure your integration by using shell commands. Below you can find one way to access the cli of your homegear instance. There are various other procedures to achieve the same, but this is one of the easiest ways to do so.
 
 ## Preconditions
 * On hassio install the addon to have ssh access over a web terminal: https://github.com/hassio-addons/addon-ssh
