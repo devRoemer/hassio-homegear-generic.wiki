@@ -6,6 +6,7 @@ You might wish to configure your integration by using shell commands. Below you 
 * For security reasons you can manually start the addon if you need access and leave it stopped otherwise
 
 ## How to access cli
+* Click on the Terminal icon in the menu (that appears after installing and starting the addon mentioned above)
 * Call "docker ps -a"
 * Note the first 4 digits of the container id of the image "devroemer/hassio-homegear-generic-<arch>:<version>"
 * Call "docker exec -it <first4DigitsOfDockerId> /bin/bash"
