@@ -3,10 +3,12 @@ The admin ui is available by calling the following url:
 http://HASSIO-IP:2001/admin/
 
 ### Pre-Requirements
-In "/config/homegear/rpcservers.conf" the section for port 2001 has to be changed.
-
-Set webserver block to true (and consider following the recommendation in the comment above and disable the rpc server):
+In "/config/homegear/rpcservers.conf" the section for port 2001 has to be changed ([RPCServer1]):
+`interface = ::`
 `webServer = true`
+`rpcServer = false # Optional (Web server and RPC server shouldn't be enabled on the same port for security reasons)`
+
+Disable all other rpc servers you don't need. (see https://github.com/devRoemer/hassio-homegear-generic/wiki/Post-Setup-instructions#disable-unused-rpcservers)
 
 ## Ingress support
 
